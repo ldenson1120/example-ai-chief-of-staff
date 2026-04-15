@@ -44,6 +44,7 @@ See `_memory/WORKING_MEMORY.md` for current state and open questions.
 - `_skills/weekly-linkedin-idea/` — Wednesday scheduled post from backlog
 - `_skills/cover-letter/` — ATS analysis + cover letter writing
 - `_skills/interview-prep/` — pre-brief generator and story bank system
+- `_skills/decision-log-entry/` — log decisions to DECISIONS.md without re-litigating them
 - `_skills/handoff/` — session handoff doc when context gets long
 
 ### Research

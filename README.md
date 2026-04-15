@@ -1,8 +1,8 @@
 # AI Chief of Staff
 
-A personal operating system built on Claude and Anthropic's Cowork. This is the actual setup I use to run my job search, manage my content pipeline, prep for interviews, and keep context persistent across sessions.
+A personal operating system built on Claude and Anthropic's Cowork. This is the actual setup I use — built for my own job search and content workflow, now shared here so you can adapt it to yours.
 
-I'm a VP of Marketing who's spent my career at early-stage B2B SaaS companies in developer tools and data infrastructure. I built this because I was spending too much time re-explaining context to AI tools that had no memory of what I was working on or how I think. This solves that.
+The problem I was solving: I kept re-explaining context to AI tools that had no memory of what I was working on, how I write, or what I'd already decided. Every session started from zero. This system fixes that. Claude reads a set of structured files at the start of each session and picks up where you left off — your voice, your priorities, your decisions already made.
 
 ---
 
@@ -16,7 +16,7 @@ The system has four layers:
 
 **Memory** — what's active right now. Working state across projects, a log of decisions already made (so I don't relitigate them), and a content pipeline. Updated after significant sessions.
 
-**Skills** — specific workflows Claude executes on command or on a schedule. Morning briefing, LinkedIn post drafting, cover letter writing, interview prep, session handoff. Each skill is a markdown file with instructions Claude follows.
+**Skills** — specific workflows Claude executes on command or on a schedule. Morning briefing, LinkedIn post drafting, cover letter writing, interview prep, decision logging, session handoff. Each skill is a markdown file with instructions Claude follows.
 
 **Job Search** — resumes, cover letters archive, interview pre-briefs. Kept separate because it's time-bounded and not part of the core system.
 
@@ -44,6 +44,7 @@ vault-root/
 │   ├── weekly-linkedin-idea/SKILL.md← Wednesday scheduled draft from backlog
 │   ├── cover-letter/SKILL.md        ← ATS analysis + tailored cover letter
 │   ├── interview-prep/SKILL.md      ← pre-brief generator + story bank system
+│   ├── decision-log-entry/SKILL.md  ← log decisions to DECISIONS.md without re-litigating them
 │   └── handoff/SKILL.md             ← session handoff doc when context gets long
 ├── Job Search [YEAR]/
 │   ├── Resumes/                     ← PDF resume versions
